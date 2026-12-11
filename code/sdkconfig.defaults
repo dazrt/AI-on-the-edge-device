@@ -205,3 +205,4 @@ CONFIG_ESP32_UNIVERSAL_MAC_ADDRESSES=4
 CONFIG_ESP_MAC_IGNORE_MAC_CRC_ERROR=y              #<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< for my broken eFuses
 # CONFIG_ESP_MAC_USE_CUSTOM_MAC_AS_BASE_MAC is not set
 # end of MAC Config
+
